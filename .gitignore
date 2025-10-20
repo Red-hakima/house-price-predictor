@@ -1,0 +1,9 @@
+**Content:**
+```
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+*.pkl
+housing_data.csv
