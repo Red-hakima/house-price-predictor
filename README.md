@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🏠 House Price Predictor
 
 AI-powered house price prediction with interactive visualizations.
@@ -77,3 +78,4 @@ MIT License
 ## Author
 
 Hakima Reddad
+=======
